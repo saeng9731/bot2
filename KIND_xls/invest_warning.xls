@@ -33,7 +33,40 @@
 		
 			
 	<tr>
+		<td style="text-align:center;">32</td>
+		<td>에이엘로봇</td>
+		<td style='mso-number-format: "@";text-align:center;'>
+			471800
+		</td>		
+		<td style="text-align:center;">2026-12-09</td>
+		<td style="text-align:center;">2026-12-10</td>
+		<td style="text-align:center;">-</td>
+	</tr>
+			
+	<tr>
+		<td style="text-align:center;">31</td>
+		<td>이글루</td>
+		<td style='mso-number-format: "@";text-align:center;'>
+			067920
+		</td>		
+		<td style="text-align:center;">2026-12-09</td>
+		<td style="text-align:center;">2026-12-10</td>
+		<td style="text-align:center;">-</td>
+	</tr>
+			
+	<tr>
 		<td style="text-align:center;">30</td>
+		<td>인스피언</td>
+		<td style='mso-number-format: "@";text-align:center;'>
+			465480
+		</td>		
+		<td style="text-align:center;">2026-12-09</td>
+		<td style="text-align:center;">2026-12-10</td>
+		<td style="text-align:center;">-</td>
+	</tr>
+			
+	<tr>
+		<td style="text-align:center;">29</td>
 		<td>한국정보인증</td>
 		<td style='mso-number-format: "@";text-align:center;'>
 			053300
@@ -44,7 +77,7 @@
 	</tr>
 			
 	<tr>
-		<td style="text-align:center;">29</td>
+		<td style="text-align:center;">28</td>
 		<td>라닉스</td>
 		<td style='mso-number-format: "@";text-align:center;'>
 			317120
@@ -55,7 +88,7 @@
 	</tr>
 			
 	<tr>
-		<td style="text-align:center;">28</td>
+		<td style="text-align:center;">27</td>
 		<td>아이티센피엔에스</td>
 		<td style='mso-number-format: "@";text-align:center;'>
 			232830
@@ -66,7 +99,7 @@
 	</tr>
 			
 	<tr>
-		<td style="text-align:center;">27</td>
+		<td style="text-align:center;">26</td>
 		<td>케이씨에스</td>
 		<td style='mso-number-format: "@";text-align:center;'>
 			115500
@@ -77,7 +110,7 @@
 	</tr>
 			
 	<tr>
-		<td style="text-align:center;">26</td>
+		<td style="text-align:center;">25</td>
 		<td>파수AI</td>
 		<td style='mso-number-format: "@";text-align:center;'>
 			150900
@@ -88,7 +121,7 @@
 	</tr>
 			
 	<tr>
-		<td style="text-align:center;">25</td>
+		<td style="text-align:center;">24</td>
 		<td>드림시큐리티</td>
 		<td style='mso-number-format: "@";text-align:center;'>
 			203650
@@ -99,7 +132,7 @@
 	</tr>
 			
 	<tr>
-		<td style="text-align:center;">24</td>
+		<td style="text-align:center;">23</td>
 		<td>엑스게이트</td>
 		<td style='mso-number-format: "@";text-align:center;'>
 			356680
@@ -110,7 +143,7 @@
 	</tr>
 			
 	<tr>
-		<td style="text-align:center;">23</td>
+		<td style="text-align:center;">22</td>
 		<td>스피어</td>
 		<td style='mso-number-format: "@";text-align:center;'>
 			347700
@@ -121,7 +154,7 @@
 	</tr>
 			
 	<tr>
-		<td style="text-align:center;">22</td>
+		<td style="text-align:center;">21</td>
 		<td>아이씨티케이</td>
 		<td style='mso-number-format: "@";text-align:center;'>
 			456010
@@ -132,7 +165,7 @@
 	</tr>
 			
 	<tr>
-		<td style="text-align:center;">21</td>
+		<td style="text-align:center;">20</td>
 		<td>아이크래프트</td>
 		<td style='mso-number-format: "@";text-align:center;'>
 			052460
@@ -143,7 +176,7 @@
 	</tr>
 			
 	<tr>
-		<td style="text-align:center;">20</td>
+		<td style="text-align:center;">19</td>
 		<td>우리로</td>
 		<td style='mso-number-format: "@";text-align:center;'>
 			046970
@@ -154,7 +187,7 @@
 	</tr>
 			
 	<tr>
-		<td style="text-align:center;">19</td>
+		<td style="text-align:center;">18</td>
 		<td>퀀텀레일</td>
 		<td style='mso-number-format: "@";text-align:center;'>
 			070300
@@ -165,7 +198,7 @@
 	</tr>
 			
 	<tr>
-		<td style="text-align:center;">18</td>
+		<td style="text-align:center;">17</td>
 		<td>티앤이코리아</td>
 		<td style='mso-number-format: "@";text-align:center;'>
 			0053F0
@@ -176,7 +209,7 @@
 	</tr>
 			
 	<tr>
-		<td style="text-align:center;">17</td>
+		<td style="text-align:center;">16</td>
 		<td>가이아코퍼레이션</td>
 		<td style='mso-number-format: "@";text-align:center;'>
 			296520
@@ -187,7 +220,7 @@
 	</tr>
 			
 	<tr>
-		<td style="text-align:center;">16</td>
+		<td style="text-align:center;">15</td>
 		<td>애니메디솔루션</td>
 		<td style='mso-number-format: "@";text-align:center;'>
 			390110
@@ -198,7 +231,7 @@
 	</tr>
 			
 	<tr>
-		<td style="text-align:center;">15</td>
+		<td style="text-align:center;">14</td>
 		<td>에이전트AI</td>
 		<td style='mso-number-format: "@";text-align:center;'>
 			060900
@@ -209,7 +242,7 @@
 	</tr>
 			
 	<tr>
-		<td style="text-align:center;">14</td>
+		<td style="text-align:center;">13</td>
 		<td>라온시큐어</td>
 		<td style='mso-number-format: "@";text-align:center;'>
 			042510
@@ -220,7 +253,7 @@
 	</tr>
 			
 	<tr>
-		<td style="text-align:center;">13</td>
+		<td style="text-align:center;">12</td>
 		<td>안랩</td>
 		<td style='mso-number-format: "@";text-align:center;'>
 			053800
@@ -231,7 +264,7 @@
 	</tr>
 			
 	<tr>
-		<td style="text-align:center;">12</td>
+		<td style="text-align:center;">11</td>
 		<td>케이앤에스아이앤씨</td>
 		<td style='mso-number-format: "@";text-align:center;'>
 			487400
@@ -242,7 +275,7 @@
 	</tr>
 			
 	<tr>
-		<td style="text-align:center;">11</td>
+		<td style="text-align:center;">10</td>
 		<td>RF머트리얼즈</td>
 		<td style='mso-number-format: "@";text-align:center;'>
 			327260
@@ -253,7 +286,7 @@
 	</tr>
 			
 	<tr>
-		<td style="text-align:center;">10</td>
+		<td style="text-align:center;">9</td>
 		<td>대성하이텍</td>
 		<td style='mso-number-format: "@";text-align:center;'>
 			129920
@@ -264,7 +297,7 @@
 	</tr>
 			
 	<tr>
-		<td style="text-align:center;">9</td>
+		<td style="text-align:center;">8</td>
 		<td>휴림에이텍</td>
 		<td style='mso-number-format: "@";text-align:center;'>
 			078590
@@ -275,7 +308,7 @@
 	</tr>
 			
 	<tr>
-		<td style="text-align:center;">8</td>
+		<td style="text-align:center;">7</td>
 		<td>휴림로봇</td>
 		<td style='mso-number-format: "@";text-align:center;'>
 			090710
@@ -286,7 +319,7 @@
 	</tr>
 			
 	<tr>
-		<td style="text-align:center;">7</td>
+		<td style="text-align:center;">6</td>
 		<td>대한광통신</td>
 		<td style='mso-number-format: "@";text-align:center;'>
 			010170
@@ -294,17 +327,6 @@
 		<td style="text-align:center;">2026-11-24</td>
 		<td style="text-align:center;">2026-11-25</td>
 		<td style="text-align:center;">2026-12-10</td>
-	</tr>
-			
-	<tr>
-		<td style="text-align:center;">6</td>
-		<td>썸에이지</td>
-		<td style='mso-number-format: "@";text-align:center;'>
-			208640
-		</td>		
-		<td style="text-align:center;">2026-11-24</td>
-		<td style="text-align:center;">2026-11-25</td>
-		<td style="text-align:center;">2026-12-03</td>
 	</tr>
 			
 	<tr>
